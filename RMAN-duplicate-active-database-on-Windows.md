@@ -10,6 +10,7 @@
 * _Version_: 11.2.0
 
 
+
 ## STEPS TO DUPLICATE DATABASE
 ### 1. Create new directories for the target database.
 
