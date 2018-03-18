@@ -1,4 +1,3 @@
-# Duplicate from active database using RMAN
 **Source database:**
 * _Database name_: ANAJ
 * _Version_: 11.2.0
